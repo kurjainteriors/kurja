@@ -33,7 +33,7 @@ const Contact = () => {
 					</h1>
 					<div className="space-y-2 flex flex-col items-start justify-start p-4 text-gray-600">
 						<a
-							href="https://maps.app.goo.gl/dPnkbARkjK3eX1BD9"
+							href="https://maps.app.goo.gl/rfoPQBotqxQfgbYF8"
 							aria-label="google maps"
 							target="_blank"
 							rel="noreferrer"
@@ -68,7 +68,7 @@ const Contact = () => {
 				</div>
 				<div className="h-full mx-4 ">
 					<iframe
-						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.55115162445!2d77.4812986750652!3d13.000535187317405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3dc644dafa6b%3A0xc3325212f780b214!2sKURJA%20INTERIOR%20SPACE!5e0!3m2!1sen!2sin!4v1742560022309!5m2!1sen!2sin"
+						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.5508179553067!2d77.48156737507692!3d13.000556487317484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3df4081ac969%3A0x579b00f2100cd074!2sKurja%20Interior%20Space%20LLP!5e0!3m2!1sen!2sin!4v1748180161242!5m2!1sen!2sin"
 						width="600"
 						height="450"
 						style={{ border: 0 }}
